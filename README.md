@@ -5,12 +5,12 @@ Place project files to folder, which will contain all project files (databases, 
 
 ❗ Change variables in the `.env` to meet your requirements.
 
-💡 Note that the `.env` file should be in the same directory as `nextcloud-traefik-letsencrypt-docker-compose.yml`.
+💡 Note that the `.env` file should be in the same directory as `docker-compose.yml`.
 
 Deploy Nextcloud using Docker Compose:
 
 ```
-docker compose -f nextcloud-onlyoffice-traefik-letsencrypt-docker-compose.yml -p nextcloud up -d
+docker compose up -d
 ```
 ## Background Jobs Using Cron
 
